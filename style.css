@@ -1,0 +1,248 @@
+/* --- Root Variables for Consistency --- */
+:root {
+    --primary-blue: #1a2a6c;
+    --accent-gold: #fdbb2d;
+    --text-dark: #2c3e50;
+    --text-light: #ecf0f1;
+    --bg-gray: #f8f9fa;
+    --white: #ffffff;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Base Styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--bg-gray);
+    color: var(--text-dark);
+    line-height: 1.8;
+}
+
+h1, h2, h3, .logo {
+    font-family: 'Playfair Display', serif;
+}
+
+/* --- Navigation --- */
+header {
+    background-color: var(--primary-blue);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: var(--shadow);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    color: var(--accent-gold);
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.nav-links li {
+    margin-left: 30px;
+    position: relative;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-light);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--accent-gold);
+}
+
+/* --- Dropdown Logic --- */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: var(--white);
+    min-width: 280px;
+    box-shadow: var(--shadow);
+    border-radius: 4px;
+    padding: 10px 0;
+}
+
+.dropdown-content li {
+    margin: 0;
+}
+
+.dropdown-content a {
+    color: var(--text-dark);
+    padding: 10px 20px;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+    color: var(--primary-blue);
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('church-bg.jpg'); /* Replace with a real image if available */
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.author {
+    font-size: 1.2rem;
+    color: var(--accent-gold);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.divider {
+    width: 100px;
+    margin: 20px auto;
+    border: 1px solid var(--accent-gold);
+}
+
+.scripture {
+    max-width: 800px;
+    font-size: 1.4rem;
+    margin: 20px auto;
+    font-style: italic;
+}
+
+/* --- Grid & Cards --- */
+.container {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.info-card {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease;
+    border-top: 4px solid var(--primary-blue);
+}
+
+.info-card:hover {
+    transform: translateY(-10px);
+}
+
+.card-number {
+    font-size: 2rem;
+    color: #ddd;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+/* --- Chapter Layouts --- */
+.chapter-content {
+    background: var(--white);
+    padding: 50px;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+}
+
+.chapter-label {
+    color: var(--primary-blue);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.sub-section {
+    margin: 40px 0;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+/* --- Buttons --- */
+.btn-primary, .btn-secondary {
+    display: inline-block;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: var(--accent-gold);
+    color: var(--primary-blue);
+}
+
+.btn-secondary {
+    background-color: #eee;
+    color: #555;
+    margin-right: 10px;
+}
+
+.btn-primary:hover {
+    filter: brightness(90%);
+}
+
+/* --- PDF Viewer --- */
+.pdf-container {
+    margin-top: 30px;
+    border: 5px solid #eee;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #222;
+    color: #999;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 60px;
+}
+
+.footer-content p {
+    margin: 5px 0;
+    font-size: 0.9rem;
+}
